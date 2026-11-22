@@ -364,3 +364,21 @@ summary::marker{color:var(--accent)}
 .hctl .mobile-menu,.mobile-menu{display:inline-flex!important;align-items:center;justify-content:center;gap:7px;white-space:nowrap;line-height:1;height:40px;padding:0 14px!important;font-size:14px;font-weight:900;border-radius:12px}
 .hctl select{max-width:84px}
 @media(max-width:380px){.hctl{gap:6px}.hctl select{max-width:72px;padding:0 6px}.mobile-menu{padding:0 11px!important}.wordmark{font-size:19px}}
+
+/* ===== Phademy expansion: result cards, tables, diagrams ===== */
+.xcv{width:100%;display:block;margin-top:8px;border:1.5px solid var(--line);border-radius:16px;background:var(--surface)}
+.xcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:8px;margin:12px 0 4px}
+.xcard{border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:10px 12px;min-width:0}
+.xcard small{display:block;color:var(--muted);font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.05em}
+.xcard b{display:block;font-size:17px;margin-top:3px;overflow-wrap:anywhere}
+.xcard.hl{border-color:var(--accent);background:var(--surface2)}
+.xtbl{overflow-x:auto;margin:10px 0;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.xtbl table{border-collapse:collapse;width:100%;font-size:13px}
+.xtbl th{background:var(--surface2);text-align:right;padding:8px 10px;font-weight:800;white-space:nowrap}
+.xtbl td{padding:7px 10px;text-align:right;border-top:1px solid var(--line);white-space:nowrap}
+.xtbl th:first-child,.xtbl td:first-child{text-align:left}
+.xtbl tr.hl td{background:var(--surface2);font-weight:800}
+.xtbl tfoot td{font-weight:800;background:var(--surface2)}
+.nuc{display:inline-flex;align-items:center;white-space:nowrap}
+.nuc i{display:inline-flex;flex-direction:column;font-style:normal;font-size:.55em;line-height:1.1;margin-right:2px;text-align:right}
+.eqrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
