@@ -1,0 +1,420 @@
+{
+  "mathematics": [
+    {
+      "topic": "Percentages",
+      "type": "general",
+      "q": "Find 15% of 240.",
+      "options": [
+        "24",
+        "30",
+        "36",
+        "40"
+      ],
+      "answer": 2,
+      "explanation": "15% of 240 = (15/100) × 240 = 0.15 × 240 = 36.",
+      "working": [
+        "Convert 15% to a fraction: 15/100.",
+        "Multiply: (15/100) × 240.",
+        "15 × 240 ÷ 100 = 36."
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "topic": "Linear equations",
+      "type": "general",
+      "q": "Solve 3x − 7 = 11.",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "Add 7 to both sides, then divide both sides by 3.",
+      "working": [
+        "3x − 7 = 11",
+        "3x = 11 + 7 = 18",
+        "x = 18 ÷ 3 = 6."
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "topic": "Mensuration",
+      "type": "general",
+      "q": "A triangle has a base of 12 cm and a perpendicular height of 5 cm. Find its area.",
+      "options": [
+        "17 cm²",
+        "30 cm²",
+        "60 cm²",
+        "120 cm²"
+      ],
+      "answer": 1,
+      "explanation": "The area of a triangle is half the product of its base and perpendicular height.",
+      "working": [
+        "Area = ½ × base × height.",
+        "Area = ½ × 12 × 5.",
+        "Area = 30 cm²."
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "topic": "Statistics",
+      "type": "general",
+      "q": "Find the mean of 4, 6, 8 and 10.",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "Mean = sum of observations divided by the number of observations.",
+      "working": [
+        "Sum = 4 + 6 + 8 + 10 = 28.",
+        "There are 4 values.",
+        "Mean = 28 ÷ 4 = 7."
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "topic": "Indices",
+      "type": "general",
+      "q": "Evaluate 2³ × 2².",
+      "options": [
+        "16",
+        "24",
+        "32",
+        "64"
+      ],
+      "answer": 2,
+      "explanation": "When powers with the same base are multiplied, add their indices: 2³ × 2² = 2⁵ = 32.",
+      "working": [
+        "Add the indices: 3 + 2 = 5.",
+        "Evaluate 2⁵ = 2 × 2 × 2 × 2 × 2 = 32."
+      ],
+      "difficulty": "Easy"
+    }
+  ],
+  "english": [
+    {
+      "topic": "Parts of speech",
+      "type": "general",
+      "q": "Which word is an abstract noun in the sentence: “Her kindness impressed everyone”?",
+      "options": [
+        "Her",
+        "kindness",
+        "impressed",
+        "everyone"
+      ],
+      "answer": 1,
+      "explanation": "Kindness names a quality that cannot be touched or physically seen. It is an abstract noun.",
+      "difficulty": "Easy"
+    },
+    {
+      "topic": "Subject–verb agreement",
+      "type": "general",
+      "q": "Choose the correct verb: “Each of the players ___ ready.”",
+      "options": [
+        "are",
+        "were",
+        "is",
+        "have"
+      ],
+      "answer": 2,
+      "explanation": "Each is grammatically singular and takes a singular verb. The correct sentence is “Each of the players is ready.”",
+      "difficulty": "Easy"
+    },
+    {
+      "topic": "Pronouns",
+      "type": "general",
+      "q": "Choose the correct expression: “The secret is between you and ___.”",
+      "options": [
+        "I",
+        "myself",
+        "me",
+        "mine"
+      ],
+      "answer": 2,
+      "explanation": "A pronoun following the preposition “between” takes the objective case. “Me” is the objective form of “I”.",
+      "difficulty": "Easy"
+    },
+    {
+      "topic": "Tenses",
+      "type": "general",
+      "q": "Which sentence is in the present perfect tense?",
+      "options": [
+        "She writes every day.",
+        "She has written the letter.",
+        "She wrote yesterday.",
+        "She will write tomorrow."
+      ],
+      "answer": 1,
+      "explanation": "The present perfect is formed with has or have plus the past participle. “Has written” is the present perfect form.",
+      "difficulty": "Easy"
+    },
+    {
+      "topic": "Punctuation",
+      "type": "general",
+      "q": "Which sentence uses the apostrophe correctly to show that the bag belongs to one girl?",
+      "options": [
+        "The girls bag is red.",
+        "The girls' bag is red.",
+        "The girl's bag is red.",
+        "The girl,s bag is red."
+      ],
+      "answer": 2,
+      "explanation": "For a singular noun, add apostrophe + s to show possession: the girl's bag.",
+      "difficulty": "Easy"
+    }
+  ],
+  "physics": [
+    {
+      "topic": "Speed",
+      "type": "general",
+      "q": "A cyclist travels 150 m in 10 s. What is the average speed?",
+      "options": [
+        "10 m/s",
+        "15 m/s",
+        "20 m/s",
+        "1500 m/s"
+      ],
+      "answer": 1,
+      "explanation": "Average speed is total distance divided by total time.",
+      "working": [
+        "Speed = distance ÷ time.",
+        "Speed = 150 m ÷ 10 s.",
+        "Speed = 15 m/s."
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "topic": "Force and weight",
+      "type": "general",
+      "q": "Calculate the weight of a 5 kg object. Take g = 10 m/s².",
+      "options": [
+        "0.5 N",
+        "5 N",
+        "50 N",
+        "500 N"
+      ],
+      "answer": 2,
+      "explanation": "Weight is the gravitational force on a body: W = mg.",
+      "working": [
+        "Mass, m = 5 kg; gravitational field strength, g = 10 m/s².",
+        "W = mg = 5 × 10.",
+        "W = 50 N."
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "topic": "Electricity",
+      "type": "general",
+      "q": "A 4 Ω resistor is connected across a 12 V supply. Find the current.",
+      "options": [
+        "0.33 A",
+        "3 A",
+        "8 A",
+        "48 A"
+      ],
+      "answer": 1,
+      "explanation": "Ohm’s law states V = IR, so I = V/R.",
+      "working": [
+        "I = V ÷ R.",
+        "I = 12 V ÷ 4 Ω.",
+        "I = 3 A."
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "topic": "Density",
+      "type": "general",
+      "q": "A substance has a mass of 200 g and a volume of 50 cm³. Find its density.",
+      "options": [
+        "2 g/cm³",
+        "4 g/cm³",
+        "10 g/cm³",
+        "250 g/cm³"
+      ],
+      "answer": 1,
+      "explanation": "Density is mass divided by volume.",
+      "working": [
+        "Density = mass ÷ volume.",
+        "Density = 200 g ÷ 50 cm³.",
+        "Density = 4 g/cm³."
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "topic": "Waves",
+      "type": "general",
+      "q": "A wave has a period of 0.02 s. What is its frequency?",
+      "options": [
+        "0.02 Hz",
+        "2 Hz",
+        "20 Hz",
+        "50 Hz"
+      ],
+      "answer": 3,
+      "explanation": "Frequency is the reciprocal of period: f = 1/T.",
+      "working": [
+        "T = 0.02 s.",
+        "f = 1 ÷ 0.02.",
+        "f = 50 Hz."
+      ],
+      "difficulty": "Easy"
+    }
+  ],
+  "chemistry": [
+    {
+      "topic": "Atomic structure",
+      "type": "general",
+      "q": "The atomic number of an element is equal to the number of:",
+      "options": [
+        "neutrons only",
+        "protons",
+        "protons and neutrons",
+        "electron shells"
+      ],
+      "answer": 1,
+      "explanation": "The atomic number is the number of protons in the nucleus. In a neutral atom, it is also equal to the number of electrons.",
+      "difficulty": "Easy"
+    },
+    {
+      "topic": "Mole concept",
+      "type": "general",
+      "q": "What is the relative molecular mass of water, H₂O? (H = 1, O = 16)",
+      "options": [
+        "16",
+        "17",
+        "18",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "Add the relative atomic masses of all atoms in the formula.",
+      "working": [
+        "H₂O contains 2 hydrogen atoms and 1 oxygen atom.",
+        "Mr = (2 × 1) + 16.",
+        "Mr = 18."
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "topic": "Acids and bases",
+      "type": "general",
+      "q": "The reaction between an acid and a base to form salt and water is called:",
+      "options": [
+        "oxidation",
+        "neutralisation",
+        "decomposition",
+        "polymerisation"
+      ],
+      "answer": 1,
+      "explanation": "Neutralisation occurs when an acid reacts with a base or alkali to produce salt and water.",
+      "difficulty": "Easy"
+    },
+    {
+      "topic": "Chemical reactions",
+      "type": "general",
+      "q": "In a closed system, the total mass before and after a chemical reaction remains the same. This is the law of:",
+      "options": [
+        "multiple proportions",
+        "conservation of mass",
+        "definite proportions",
+        "gas volumes"
+      ],
+      "answer": 1,
+      "explanation": "The law of conservation of mass states that matter is neither created nor destroyed in an ordinary chemical reaction.",
+      "difficulty": "Easy"
+    },
+    {
+      "topic": "Measurement and units",
+      "type": "general",
+      "q": "Convert 250 cm³ to dm³.",
+      "options": [
+        "0.025 dm³",
+        "0.25 dm³",
+        "2.5 dm³",
+        "25 dm³"
+      ],
+      "answer": 1,
+      "explanation": "There are 1,000 cm³ in 1 dm³.",
+      "working": [
+        "1 dm³ = 1,000 cm³.",
+        "250 cm³ ÷ 1,000 = 0.25 dm³."
+      ],
+      "difficulty": "Easy"
+    }
+  ],
+  "biology": [
+    {
+      "topic": "Cell biology",
+      "type": "general",
+      "q": "Which cell organelle is chiefly responsible for releasing usable energy during aerobic respiration?",
+      "options": [
+        "Ribosome",
+        "Mitochondrion",
+        "Vacuole",
+        "Cell wall"
+      ],
+      "answer": 1,
+      "explanation": "Mitochondria are the main sites of aerobic respiration and ATP production in eukaryotic cells.",
+      "difficulty": "Easy"
+    },
+    {
+      "topic": "Nutrition in plants",
+      "type": "general",
+      "q": "Which green pigment absorbs light energy for photosynthesis?",
+      "options": [
+        "Haemoglobin",
+        "Melanin",
+        "Chlorophyll",
+        "Keratin"
+      ],
+      "answer": 2,
+      "explanation": "Chlorophyll in chloroplasts absorbs light energy used to drive photosynthesis.",
+      "difficulty": "Easy"
+    },
+    {
+      "topic": "Movement of substances",
+      "type": "general",
+      "q": "Diffusion is the net movement of particles from a region of:",
+      "options": [
+        "low concentration to high concentration",
+        "high concentration to low concentration",
+        "low pressure to high pressure only",
+        "equal concentration to higher concentration"
+      ],
+      "answer": 1,
+      "explanation": "Diffusion is the net movement of particles down a concentration gradient, from higher to lower concentration.",
+      "difficulty": "Easy"
+    },
+    {
+      "topic": "Transport in plants",
+      "type": "general",
+      "q": "Which plant tissue transports water and mineral salts mainly from roots to the leaves?",
+      "options": [
+        "Phloem",
+        "Xylem",
+        "Epidermis",
+        "Cortex"
+      ],
+      "answer": 1,
+      "explanation": "Xylem vessels and tracheids conduct water and dissolved mineral salts from the roots towards the rest of the plant.",
+      "difficulty": "Easy"
+    },
+    {
+      "topic": "Genetics",
+      "type": "general",
+      "q": "Alternative forms of the same gene are called:",
+      "options": [
+        "chromatids",
+        "alleles",
+        "tissues",
+        "enzymes"
+      ],
+      "answer": 1,
+      "explanation": "Alleles are alternative forms of a gene found at the same locus on homologous chromosomes.",
+      "difficulty": "Easy"
+    }
+  ]
+}

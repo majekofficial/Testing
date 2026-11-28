@@ -70,3 +70,17 @@ project folder (the folder that contains index.html and `source/`) and upload th
 Do NOT edit the calculator .html pages by hand: the next rebuild would overwrite your edit.
 Extra CSS for the articles is `source/part6.css` (added automatically to phademy.css).
 Running build2.py twice gives the same site (checked), so it is safe to repeat.
+
+V2 THEME (teal / orange / black / yellow)
+- New look added as a block at the very end of phademy.css (also saved on its own as source/theme-v2.css).
+- The page files at the top level are the final, current version. Do not re-run the old build scripts in source/, they would remove the new look.
+- Light/dark colours are the variables at the top of that block (--teal, --accent, --key, --util, --yellow, --red).
+- Fonts: Lato loads from Google Fonts (link in each page head).
+
+
+V3.4 - Search snippet and clarity update (17 November 2026)
+- Rewrote all 53 calculator meta descriptions to match the calculator's actual inputs, outputs and limitations.
+- Shortened long SEO titles and kept each calculator title and description unique.
+- Updated homepage, subject hub and calculator-card descriptions for consistent wording.
+- Refreshed Open Graph descriptions, the shared page note and sitemap lastmod dates.
+- Updated the browser bundle cache key. Calculator logic and layouts were not intentionally changed.
